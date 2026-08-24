@@ -432,7 +432,7 @@ section { padding: 6rem 0; }
 }
 
 .skills-grid .skill-group {
-  flex: 0 1 calc(33.333% - 1.34rem);
+  flex: 0 0 calc(33.333% - 1.34rem);
   min-width: 240px;
 }
 .skill-group {
