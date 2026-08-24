@@ -340,15 +340,9 @@ section { padding: 6rem 0; }
 #projects { background: var(--white); }
 
 .projects-grid {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1.5rem;
-  justify-content: center;
-}
-
-.projects-grid .project-card {
-  flex: 1 1 300px;
-  max-width: calc(33.333% - 1rem);
 }
 
 .project-card {
@@ -438,8 +432,8 @@ section { padding: 6rem 0; }
 }
 
 .skills-grid .skill-group {
-  flex: 1 1 240px;
-  max-width: calc(25% - 1.5rem);
+  flex: 0 1 calc(33.333% - 1.34rem);
+  min-width: 240px;
 }
 .skill-group {
   background: var(--white);
