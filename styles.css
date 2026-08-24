@@ -340,9 +340,15 @@ section { padding: 6rem 0; }
 #projects { background: var(--white); }
 
 .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
+  justify-content: center;
+}
+
+.projects-grid .project-card {
+  flex: 0 1 calc(33.333% - 1rem);
+  min-width: 300px;
 }
 
 .project-card {
